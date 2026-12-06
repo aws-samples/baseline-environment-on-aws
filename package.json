@@ -28,7 +28,7 @@
     "@types/jest": "^30.0.0",
     "@types/node": "^22.18.8",
     "eslint": "^9.37.0",
-    "eslint-config-prettier": "^10.1.8",
+    "eslint-config-prettier": "^10.1.9",
     "knip": "^5.64.2",
     "lint-staged": "^16.2.3",
     "prettier": "^3.8.4",
